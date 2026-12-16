@@ -1,0 +1,25 @@
+# Visual Studio / .NET derleme çıktıları ve kullanıcıya özel dosyalar
+.vs/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+*.user
+*.suo
+*.rsuser
+*.cache
+*.tmp
+TestResults/
+packages/
+.idea/
+.vscode/
+Thumbs.db
+
+# Bulut tabanlı bir API'ye geçilirse API anahtarı yerel dosyada tutulur, depoya YÜKLENMEZ
+ayarlar.local.json
+appsettings.local.json
+*.key
+.env
+
+# Kaydedilen sohbet dosyaları
+sohbet-*.json

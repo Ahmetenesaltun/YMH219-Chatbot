@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Chatbot</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    Ek NuGet paketi gerekmez:
+    HttpClient (System.Net.Http) ve System.Text.Json .NET'in içinde gelir.
+  -->
+
+</Project>

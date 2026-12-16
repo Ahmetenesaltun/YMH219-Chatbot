@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chatbot", "Chatbot\Chatbot.csproj", "{E90A8E1A-8D32-41D0-9226-56543DD8D925}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E90A8E1A-8D32-41D0-9226-56543DD8D925}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E90A8E1A-8D32-41D0-9226-56543DD8D925}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E90A8E1A-8D32-41D0-9226-56543DD8D925}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E90A8E1A-8D32-41D0-9226-56543DD8D925}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {770C9C85-F8D7-422C-834A-7C170726C887}
+	EndGlobalSection
+EndGlobal
