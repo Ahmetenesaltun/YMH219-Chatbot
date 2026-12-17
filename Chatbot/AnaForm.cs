@@ -149,18 +149,19 @@ namespace Chatbot
             DurumYaz("Bot yazıyor...");
 
             bool parcaGeldi = false;
+            MarkdownTemizleyici temizleyici = new MarkdownTemizleyici();
             // Progress<T> parçaları arayüz iş parçacığına taşır; yanıt yazıldıkça ekranda görünür.
             Progress<string> parca = new Progress<string>(p =>
             {
                 parcaGeldi = true;
-                MetinEkle(p);
+                MetinEkle(temizleyici.Parca(p));
             });
 
             try
             {
                 await servis.GonderAsync(metin, parca, kaynak.Token);
                 await Task.Yield();   // son parçanın ekrana yazılmasını bekle
-                MetinEkle(Environment.NewLine);
+                MetinEkle(temizleyici.Bitir() + Environment.NewLine);
                 DurumYaz("Yanıt tamamlandı.");
             }
             catch (OperationCanceledException)
@@ -288,7 +289,7 @@ namespace Chatbot
                     MesajBasligi("Sen", Color.FromArgb(0, 90, 170), m.Zaman);
                 else
                     MesajBasligi("Bot", Color.FromArgb(0, 128, 80), m.Zaman);
-                MetinEkle(m.Icerik + Environment.NewLine);
+                MetinEkle(MarkdownTemizleyici.Temizle(m.Icerik) + Environment.NewLine);
             }
         }
 

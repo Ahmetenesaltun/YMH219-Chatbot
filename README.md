@@ -53,6 +53,7 @@ Ollama farklı bir adreste çalışıyorsa `OLLAMA_HOST` ortam değişkeniyle ad
   - 3 dakika içinde cevap yok → *Zaman aşımı*; beklenmeyen JSON → *Geçersiz servis cevabı*
   - boş mesaj / model seçilmemiş → uyarı
   - yanıt alınamayan mesaj geçmişe **eklenmez** ve tekrar gönderilebilmesi için mesaj kutusuna geri konur
+- Model talimata rağmen Markdown kalın yazı (`**...**`) kullanırsa yıldızlar sohbet alanında gösterilmez
 - **Kullanıcı geri bildirimi:** başlıkta ve durum çubuğunda "Bot yazıyor...", ilerleme göstergesi, geçmişteki mesaj sayısı; yanıt sürerken Gönder ve diğer düğmeler pasif, **Durdur** aktif
 - **İsteğe bağlı geliştirmeler (hepsi yapıldı):**
   - Bota **sistem talimatı / rol** verme: hazır roller (*Ders asistanı*, *Genel asistan*, *İngilizce pratik arkadaşı*) veya kendi talimatınız
@@ -68,6 +69,7 @@ Ollama farklı bir adreste çalışıyorsa `OLLAMA_HOST` ortam değişkeniyle ad
 | `Sohbet/ChatServisi` | **Sohbet mantığının kapsüllendiği sınıf:** konuşma geçmişi, JSON gövde hazırlama, `HttpClient` ile POST, akış yanıtını çözümleme, ağ/servis hatalarını `ChatHatasi`'na çevirme |
 | `Sohbet/Mesaj` | Bir mesaj: rol (`system`/`user`/`assistant`), içerik, zaman — Ollama'nın beklediği JSON biçiminde |
 | `Sohbet/ChatHatasi` + `HataTuru` | Servisin fırlattığı tek istisna türü; form hatanın türüne göre başlık seçer |
+| `Sohbet/MarkdownTemizleyici` | Modelin kullandığı `**kalın**` işaretlerini akış hâlindeki yanıtta (parçalara bölünse bile) ekrana yazmadan önce siler |
 | `Sohbet/SohbetKaydi` | Sohbeti (model, talimat, mesajlar) .json/.txt olarak kaydeder ve geri okur |
 | `AnaForm` | Arayüz; ağ, JSON ve dosya işlerini yukarıdaki sınıflara devreder |
 
