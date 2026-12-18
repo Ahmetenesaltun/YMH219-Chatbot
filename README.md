@@ -54,7 +54,7 @@ Ollama farklı bir adreste çalışıyorsa `OLLAMA_HOST` ortam değişkeniyle ad
   - boş mesaj / model seçilmemiş → uyarı
   - yanıt alınamayan mesaj geçmişe **eklenmez** ve tekrar gönderilebilmesi için mesaj kutusuna geri konur
 - Model talimata rağmen Markdown kalın yazı (`**...**`) kullanırsa yıldızlar sohbet alanında gösterilmez
-- **Kullanıcı geri bildirimi:** başlıkta ve durum çubuğunda "Bot yazıyor...", ilerleme göstergesi, geçmişteki mesaj sayısı; yanıt sürerken Gönder ve diğer düğmeler pasif, **Durdur** aktif
+- **Kullanıcı geri bildirimi:** başlıkta ve durum çubuğunda "Bot yazıyor...", ilerleme göstergesi, yanıtın kaç saniye sürdüğü (`Stopwatch`), geçmişteki mesaj sayısı; yanıt sürerken Gönder ve diğer düğmeler pasif, **Durdur** aktif
 - **İsteğe bağlı geliştirmeler (hepsi yapıldı):**
   - Bota **sistem talimatı / rol** verme: hazır roller (*Ders asistanı*, *Genel asistan*, *İngilizce pratik arkadaşı*) veya kendi talimatınız
   - Sohbet geçmişini **dosyaya kaydetme** (.json / .txt) ve **.json'dan geri okuma** (bot yüklenen bağlamla devam eder)

@@ -149,6 +149,7 @@ namespace Chatbot
             DurumYaz("Bot yazıyor...");
 
             bool parcaGeldi = false;
+            System.Diagnostics.Stopwatch sure = System.Diagnostics.Stopwatch.StartNew();   // yanıt süresini ölçer
             MarkdownTemizleyici temizleyici = new MarkdownTemizleyici();
             // Progress<T> parçaları arayüz iş parçacığına taşır; yanıt yazıldıkça ekranda görünür.
             Progress<string> parca = new Progress<string>(p =>
@@ -162,7 +163,8 @@ namespace Chatbot
                 await servis.GonderAsync(metin, parca, kaynak.Token);
                 await Task.Yield();   // son parçanın ekrana yazılmasını bekle
                 MetinEkle(temizleyici.Bitir() + Environment.NewLine);
-                DurumYaz("Yanıt tamamlandı.");
+                sure.Stop();
+                DurumYaz($"Yanıt tamamlandı ({sure.Elapsed.TotalSeconds:0.0} sn).");
             }
             catch (OperationCanceledException)
             {
